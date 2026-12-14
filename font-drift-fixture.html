@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Visual drift fixture</title><style>
+body{margin:40px;background:white;color:#142034}
+:root{--fixture-size:24px}
+#ref{font:var(--fixture-size)/1.25 'Arial',sans-serif;display:block;width:max-content;padding:8px}
+</style><main><h1>Visual drift fixture</h1><div id="ref">A small title can expose rendering drift.</div></main><script>
+if(new URLSearchParams(location.search).get('variant')==='larger') document.documentElement.style.setProperty('--fixture-size','25px');
+</script></html>
